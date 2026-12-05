@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://bilal1203.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=640&lines=AI+Engineer+%C2%B7+Computer+Vision+%C2%B7+Generative+AI+%C2%B7+Full-Stack;I+take+AI+from+idea+to+production;Open+to+remote+roles" alt="AI Engineer · Computer Vision · Generative AI · Full-Stack" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=760&lines=AI+Engineer+%C2%B7+Computer+Vision+%C2%B7+Generative+AI+%C2%B7+Full-Stack;I+take+AI+from+idea+to+production;Open+to+remote+roles" alt="AI Engineer · Computer Vision · Generative AI · Full-Stack" />
   </a>
 </p>
 
