@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://bilal1203.github.io"><img src="https://img.shields.io/badge/Portfolio-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ahmadbilal1203/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/ahmadbilal1203/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGcgZmlsbD0iI2ZmZiI+PGNpcmNsZSBjeD0iNSIgY3k9IjQuNiIgcj0iMi40Ii8+PHJlY3QgeD0iMi45IiB5PSI4LjYiIHdpZHRoPSI0LjIiIGhlaWdodD0iMTIuNCIvPjxwYXRoIGQ9Ik05LjYgOC42aDR2MS44Yy42LTEuMSAyLTIuMSA0LTIuMSAzLjYgMCA0LjMgMi40IDQuMyA1LjRWMjFoLTQuMnYtNi40YzAtMS41IDAtMy40LTIuMS0zLjRzLTIuNCAxLjYtMi40IDMuM1YyMUg5LjZ6Ii8+PC9nPjwvc3ZnPgo=&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ahmad.bilal.chohan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://bilal1203.github.io/docs/Ahmad_Bilal_Resume.pdf"><img src="https://img.shields.io/badge/Resume_(1_page)-6D28D9?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
   <a href="https://bilal1203.github.io/docs/Ahmad_Bilal_CV.pdf"><img src="https://img.shields.io/badge/CV_(2_pages)-4F46E5?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV" /></a>
@@ -109,6 +109,6 @@ Also: YOLO, SAM 3, TensorRT, Hugging Face, LangChain, LangGraph, RAG, OpenAI and
 
 <p align="center">
   <a href="https://bilal1203.github.io"><img src="https://img.shields.io/badge/Portfolio-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ahmadbilal1203/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/ahmadbilal1203/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGcgZmlsbD0iI2ZmZiI+PGNpcmNsZSBjeD0iNSIgY3k9IjQuNiIgcj0iMi40Ii8+PHJlY3QgeD0iMi45IiB5PSI4LjYiIHdpZHRoPSI0LjIiIGhlaWdodD0iMTIuNCIvPjxwYXRoIGQ9Ik05LjYgOC42aDR2MS44Yy42LTEuMSAyLTIuMSA0LTIuMSAzLjYgMCA0LjMgMi40IDQuMyA1LjRWMjFoLTQuMnYtNi40YzAtMS41IDAtMy40LTIuMS0zLjRzLTIuNCAxLjYtMi40IDMuM1YyMUg5LjZ6Ii8+PC9nPjwvc3ZnPgo=&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ahmad.bilal.chohan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
