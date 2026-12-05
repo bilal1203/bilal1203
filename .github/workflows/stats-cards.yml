@@ -28,6 +28,45 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      # This repo is public, so its Actions logs are public. The card library
+      # logs raw GitHub API errors, which can contain repository paths or
+      # organisation names. Register as log masks: every private repo name,
+      # every repo owner other than me (i.e. organisations and collaborators'
+      # accounts), and the text of any GraphQL error (e.g. SAML errors name the
+      # org). Later steps then print *** instead of these values. The API
+      # response is only piped through jq here and is never printed.
+      - name: Mask private repo and organisation names in logs
+        env:
+          GH_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+          ME: ${{ github.repository_owner }}
+        run: |
+          set +e -uo pipefail
+          query='query($endCursor: String) { viewer { repositories(first: 100, after: $endCursor,
+            ownerAffiliations: [OWNER, ORGANIZATION_MEMBER, COLLABORATOR]) {
+            pageInfo { hasNextPage endCursor }
+            nodes { name nameWithOwner isPrivate owner { login } } } } }'
+          cursor=null
+          count=0
+          for page in $(seq 1 50); do
+            body=$(jq -nc --arg q "$query" --argjson c "$cursor" '{query: $q, variables: {endCursor: $c}}')
+            resp=$(curl -sS -X POST -H "Authorization: bearer $GH_TOKEN" -d "$body" https://api.github.com/graphql 2>/dev/null) || { echo "::warning::Mask query failed (page $page)"; break; }
+            while IFS= read -r value; do
+              [ -n "$value" ] || continue
+              echo "::add-mask::$value"
+              count=$((count + 1))
+            done < <(jq -r --arg me "$ME" '
+                ( (.data.viewer.repositories.nodes // [])[]
+                  | select(. != null)
+                  | select(.isPrivate or ((.owner.login | ascii_downcase) != ($me | ascii_downcase)))
+                  | (.name, .nameWithOwner,
+                     (.owner.login | select(ascii_downcase != ($me | ascii_downcase)))) ),
+                ( (.errors // [])[] | (.message // empty) | split("\n")[] )
+              ' <<<"$resp" 2>/dev/null | sort -u)
+            [ "$(jq -r '.data.viewer.repositories.pageInfo.hasNextPage // false' <<<"$resp" 2>/dev/null)" = true ] || break
+            cursor=$(jq -c '.data.viewer.repositories.pageInfo.endCursor' <<<"$resp")
+          done
+          echo "Registered $count log masks."
+
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@v2
         with:
@@ -41,7 +80,20 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=tokyonight&hide_border=true
+          # JSON form (supported by the action) so "jupyter notebook" needs no URL encoding.
+          # exclude_repo: the three old public Kaggle repos (matched by exact repo name).
+          options: >-
+            {
+              "username": "${{ github.repository_owner }}",
+              "layout": "compact",
+              "role": "OWNER,ORGANIZATION_MEMBER,COLLABORATOR",
+              "exclude_repo": "Supervised-Learning-Classification-Algorithms-Implementation,Unsupervised-Learning-Clustering-Challange,Supervised-Learning-Regression-Algorithms-Implementation",
+              "hide": "jupyter notebook,html",
+              "size_weight": "0.5",
+              "count_weight": "0.5",
+              "theme": "tokyonight",
+              "hide_border": "true"
+            }
           path: profile/top-langs.svg
           token: ${{ secrets.GH_STATS_TOKEN }}
           fail_on_error: true
