@@ -1,4 +1,4 @@
-<a href="https://bilal1203.github.io"><img src="assets/banner.jpg" alt="Ahmad Bilal, AI Engineer: Computer Vision, Generative AI, Full-Stack" width="100%" /></a>
+<a href="https://bilal1203.github.io"><img src="assets/banner.png" alt="Ahmad Bilal, AI Engineer: Computer Vision, Generative AI, Full-Stack" width="100%" /></a>
 
 <h1 align="center">Hi, I'm Ahmad Bilal 👋</h1>
 
