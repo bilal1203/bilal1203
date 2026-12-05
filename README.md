@@ -1,186 +1,104 @@
-[![MasterHead](assets/languages2.png)](https://bilal1203.github.io)
+<a href="https://bilal1203.github.io"><img src="assets/banner.jpg" alt="Ahmad Bilal, AI Engineer: Computer Vision, Generative AI, Full-Stack" width="100%" /></a>
 
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=9B72FF&random=false&width=435&lines=%22Learning%2C+Living%2C+and+Leveling+up.%22" alt="Typing SVG" />
-</h2>
+<h1 align="center">Hi, I'm Ahmad Bilal 👋</h1>
 
-<h1 align="center">👋 Hey there, Ahmad Bilal here :octocat:</h1>
-
-<div align="center">
-
-[![website](https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://bilal1203.github.io) 
-[![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmadbilal1203/)&nbsp;&nbsp;
-[![Kaggle Badge](https://img.shields.io/badge/-Kaggle-23BFFF?style=for-the-badge&logo=Kaggle&logoColor=white)](https://www.kaggle.com/ahmadbilal1203)&nbsp;&nbsp;
-[![DataCamp Badge](https://img.shields.io/badge/Datacamp-05192D?style=for-the-badge&logo=datacamp&logoColor=65FF8F)](https://www.datacamp.com/portfolio/ahmadbilalchohan)&nbsp;&nbsp;
-[![Medium Badge](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ahmad.bilal.chohan)&nbsp;&nbsp;
-[![DEV Badge](https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/bilal1203)&nbsp;&nbsp;
-[![Gmail Badge](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&link=mailto:ahmad.bilal.chohan@gmail.com)](mailto:ahmad.bilal.chohan@gmail.com)&nbsp;&nbsp;
-
-</div>
-
-<br>
-  
-<img align="right" alt="Coding" widht="400" height="300" src="assets/data-scientist.gif" />
-
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=bilal1203&label=Profile%20Views&color=295564&style=flat&abbreviated=true" alt="bilal1203" /> 
+<p align="center">
+  <a href="https://bilal1203.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=640&lines=AI+Engineer+%C2%B7+Computer+Vision+%C2%B7+Generative+AI+%C2%B7+Full-Stack;I+take+AI+from+idea+to+production;Open+to+remote+roles" alt="AI Engineer · Computer Vision · Generative AI · Full-Stack" />
+  </a>
 </p>
 
-- Thanks for dropping by! I'm a passionate Machine Learning Engineer and Data Scientist, dedicated to leveraging data to drive insights and tackle complex challenges. With a background in Mechanical Engineering and a Master's focus on autonomous vehicles and object detection using LiDAR, I've ventured into the realms of AI and NLP, exploring projects that push the boundaries of machine learning.
+<p align="center">
+  <a href="https://bilal1203.github.io"><img src="https://img.shields.io/badge/Portfolio-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ahmadbilal1203/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ahmad.bilal.chohan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://bilal1203.github.io/docs/Ahmad_Bilal_Resume.pdf"><img src="https://img.shields.io/badge/Resume_(1_page)-6D28D9?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
+  <a href="https://bilal1203.github.io/docs/Ahmad_Bilal_CV.pdf"><img src="https://img.shields.io/badge/CV_(2_pages)-4F46E5?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV" /></a>
+</p>
 
-- 🔭 Currently, I'm diving deep into developing NLP applications and exploring Large Language Models (LLMs) to tackle diverse challenges. My journey includes hands-on experience in crafting solutions that blend technical prowess with creative problem-solving.
+## 👨‍💻 About me
 
-- 🌱 Always learning and expanding my skill set, I'm eager to connect with fellow enthusiasts and professionals in AI, machine learning, and data science. Let's collaborate, innovate, and dive into the exciting world of data-driven technologies together!
+<img align="right" alt="AI engineer at work, with an ahmad.py code snippet" width="380" src="assets/ai-engineer.gif" />
 
-- 📫 Connect with me on LinkedIn or explore my portfolio to delve deeper into my projects and insights. Looking forward to connecting and exchanging ideas!
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=bilal1203&label=Profile%20Views&color=2DD4BF&style=flat&abbreviated=true" alt="Profile views" />
+</p>
 
-<br>
+- 👋 Thanks for dropping by! I'm an AI Engineer who builds things that leave the notebook: computer vision on factory floors, IoT safety platforms, mixed-reality trainers and the web apps that tie them together.
 
-----
+- 🔭 Currently building production AI for industrial safety, and spending a lot of time on generative AI and agents: LLM workflows, RAG and agentic development with Claude Code.
 
-<h2 align="left">💻 Skills</h2>
+- 🧠 I started out in mechanical engineering. My Master's research on real-time 3D object detection from LiDAR is what pulled me into AI, and I never looked back.
 
-----
+- 🌱 Always picking up something new. Lately: agentic AI, AI automations with n8n, MCP servers and multi-agent systems.
 
-<h2 align="left">🎓 Certifications</h2>
+- 💬 Ask me about computer vision, edge deployment, LLM agents, or turning a messy problem into a system that ships.
 
-| Organization | Certifications Repo |
-| --- | --- |
-| DataCamp Certifications  &nbsp;&nbsp;&nbsp;&nbsp; ![DataCamp](https://img.shields.io/badge/Datacamp-05192D?style=for-the-badge&logo=datacamp&logoColor=65FF8F) | [:link:](https://github.com) |
-| Kaggle Certifications  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ![Kaggle](https://img.shields.io/badge/-Kaggle-23BFFF?style=for-the-badge&logo=Kaggle&logoColor=white) | [:link:](https://github.com) |
+- 📫 Find me on LinkedIn or by email, and see the full projects on my portfolio.
 
-----
+<br clear="right" />
 
-<h2 align="left">📜 Portfolio Contents</h2>
+## 🚀 Featured work
 
-1. [Machine Learning](#machine-learning)
-2. [Natural Language Processing](#natural-language-processing)
-3. [Database Management](#database)
-4. [Data Extraction and Web Scraping](#data-extraction-and-web-scraping)
-5. [Visualization](#visualization)
-6. [Data Science Toolkit](#data-science-tools)
-7. [MLOps](#mlops)
-8. [Web Development](#web-development)
+Most of my recent work is client or company code in private repositories. Details, results and a demo video are on my **[portfolio](https://bilal1203.github.io)**.
 
-**Projects with :star: are my personal favourites, so do check them out!**
+| Project | What it is | Highlights | Stack |
+|---|---|---|---|
+| **SafeLift Vision** | Two-camera computer-vision warning system for overhead crane danger zones | Live on site 9 days after the first commit · fine-tuned YOLO (held-out mAP50 0.98) · TensorRT FP16, 34% faster | Python, YOLO, SAM 3, TensorRT, OpenCV, Modbus TCP |
+| **Sentinel** | Lone-worker safety platform: 4G smartwatches stream vitals, GPS and SOS to a live dashboard | Eliminated all false "watch not worn" alarms in field data (72 of 72) · 800+ tests in CI · 75x target load | Node.js, Socket.io, PostgreSQL, React |
+| **ZoneZero MR** | Mixed-reality machine safety trainer on Meta Quest 3, aligned to a real roller rig | QR + spatial-anchor alignment · per-finger haptic gloves · sustained 72 fps | Unity, C#, Meta XR SDK, bHaptics, Blender |
+| **Digivyl platform** | Market scoring pipeline, sales and billing CRM, and website template platform for a US web agency | 2,301 US markets ranked · 237,801-business prospect list · automated site provisioning | Python, pandas, Playwright, Next.js, PostgreSQL |
+| **SafetyQuest** | Gamified safety induction platform (two-person team) | 10 mini-game types · role-based access · Azure CI/CD | Next.js, TypeScript, Prisma, Azure SQL |
 
-<a name="machine-learning"></a>
-<h3 align="left">:slot_machine: Machine Learning</h3>
+## 💻 Tech stack
 
-| Title | Article | Repo |
-| --- | --- | --- |
-| Comprehensive Comparison of **Supervised Learning Classification Algorithms** on the Space Titanic Dataset (Kaggle Competition Dataset) | - | [:link:](https://github.com/bilal1203/Supervised-Learning-Classification-Algorithms-Implementation) |
-| Clustering Manufacturing Control States with **Unsupervised and Semi-Supervised Learning Algorithms** (Kaggle Competition Dataset) | - | [:link:](https://github.com/bilal1203/Unsupervised-Learning-Clustering-Challange) |
-| Comprehensive Comparison of **Supervised Learning Regression Algorithms** for House Price Prediction (Kaggle Competition Dataset) | - | [:link:](https://github.com/bilal1203/Supervised-Learning-Regression-Algorithms-Implementation) |
+**Languages & AI/ML**
 
-<a name="natural-language-processing"></a>
-<h3 align="left">:bookmark_tabs: Natural Language Processing</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cs,pytorch,tensorflow,opencv,sklearn&perline=8" alt="Python, TypeScript, JavaScript, C#, PyTorch, TensorFlow, OpenCV, scikit-learn" />
+</p>
 
-| Title | Article | Repo |
-| --- | --- | --- |
+**Web, data & cloud**
 
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,fastapi,postgres,prisma,azure,aws,vercel,githubactions&perline=10" alt="Next.js, React, Node.js, FastAPI, PostgreSQL, Prisma, Azure, AWS, Vercel, GitHub Actions" />
+</p>
 
+**XR & 3D**
 
-<a name="database"></a>
-<h3 align="left">:file_cabinet: Database Management</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=unity,blender&perline=2" alt="Unity, Blender" />
+</p>
 
-| Title | Article | Repo |
-| --- | --- | --- |    
+Also: YOLO, SAM 3, TensorRT, Hugging Face, LangChain, LangGraph, RAG, OpenAI and Claude APIs, Claude Code, n8n, Playwright, pandas, Modbus TCP / PLC integration, Meta Quest 3.
 
+## 📂 Public projects
 
-<a name="data-extraction-and-web-scraping"></a>
-<h3 align="left">:toolbox: Data Extraction and Web Scraping</h3>
+| Project | Repo |
+|---|---|
+| Comparison of **supervised learning classification algorithms** on the Spaceship Titanic dataset (Kaggle) | [:link:](https://github.com/bilal1203/Supervised-Learning-Classification-Algorithms-Implementation) |
+| Clustering manufacturing control states with **unsupervised and semi-supervised learning** (Kaggle) | [:link:](https://github.com/bilal1203/Unsupervised-Learning-Clustering-Challange) |
+| Comparison of **supervised learning regression algorithms** for house price prediction (Kaggle) | [:link:](https://github.com/bilal1203/Supervised-Learning-Regression-Algorithms-Implementation) |
 
-| Title | Article | Repo |
-| --- | --- | --- |
-
-
-
-<a name="visualization"></a>
-<h3 align="left">:chart_with_upwards_trend: Visualization</h3>
-
-| Title | Article | Repo |
-| --- | --- | --- |
-
-
-
-<a name="data-science-tools"></a>
-<h3 align="left">:hammer_and_wrench: Data Science Toolkit</h3>
-
-| Title | Article | Repo |
-| --- | --- | --- |
-
-
-
-<a name="mlops"></a>
-<h3 align="left">:man_mechanic: MLOps - Machine Learning Operations</h3>
-
-| Title | Article | Repo |
-| --- | --- | --- |
-
-
-<a name="web-development"></a>
-<h3 align="left">:desktop_computer: Web Development</h3>
-
-| Title | Article | Repo |
-| --- | --- | --- |
-
-
-----
-
-<h2 align="left">📊 GitHub Analytics</h2>
-
-<br>
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=bilal1203&show_icons=true&theme=react&bg_color=003140" />
+  <img src="profile/stats.svg" alt="GitHub stats" height="170" />
+  <img src="profile/top-langs.svg" alt="Top languages" height="170" />
   <br><br>
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilal1203&theme=react&bg_color=003140" />
+  <img src="https://streak-stats.demolab.com?user=bilal1203&theme=tokyonight&hide_border=true" alt="GitHub streak" />
   <br><br>
-  <img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=bilal1203&theme=react&bg_color=003140" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bilal1203&theme=tokyo-night&hide_border=true" alt="Contribution graph" width="100%" />
 </div>
 
-----
+## 🎓 Certifications
 
-<h2 align="left">🔥 GitHub Streak</h2>
+Deep Learning Specialization (DeepLearning.AI) · Machine Learning Specialization (DeepLearning.AI / Stanford) · Hugging Face NLP Course · Data Scientist Professional (DataCamp)
 
-<br>
+---
 
-<div align="center">
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=bilal1203&theme=react&background=003140&fire=ec9528&ring=ec9528&stroke=ec9528" />
-</div>
-
-<!--
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bilal1203&show_icons=true&theme=react&bg_color=003140)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bilal1203&theme=react&bg_color=003140)
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bilal1203&theme=react&bg_color=003140)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=bilal1203&theme=react&background=003140&fire=ec9528&ring=ec9528&stroke=ec9528)
--->
-----
-
-<h2 align="left">🏆 Trophies</h2>
-
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bilal1203&theme=algolia&no-frame=true&margin-h=15&margin-w=15&column=8" alt="bilal_1203" /></a> </p>
-
-----
-
-<h2 align="left">🍺 Support Me</h2>
-<div align="center">
-  <a href="https://contra.com/ahmadbilalchohan_rfq5nlgc"><img src="https://contra.com/static/embed/media/hiremeoncontra-dark.png" alt="Hire me on Contra" height="50" width="210" /></a>
-</div>
-
-<br><br>
-
-<!--
-----
-
-<h2 align="left">👽 Visitors</h2>
-
-Counting of visitors to this page in this section started from July 3, 2024
-
-<img src="https://count.getloli.com/get/@bilal1203.github.readme?theme=moebooru" alt="Visitors" />
-
-<br>
--->
-
-[![MasterHead](assets/languages.png)](https://bilal1203.github.io)
+<p align="center">
+  <a href="https://bilal1203.github.io">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/ahmadbilal1203/">LinkedIn</a> ·
+  <a href="mailto:ahmad.bilal.chohan@gmail.com">Email</a>
+</p>
