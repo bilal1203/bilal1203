@@ -88,17 +88,27 @@ Also: YOLO, SAM 3, TensorRT, Hugging Face, LangChain, LangGraph, RAG, OpenAI and
   <br><br>
   <img src="https://streak-stats.demolab.com?user=bilal1203&theme=tokyonight&hide_border=true" alt="GitHub streak" />
   <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bilal1203&theme=tokyo-night&hide_border=true" alt="Contribution graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/bilal1203/bilal1203/output/github-snake-dark.svg" alt="Contribution snake eating the GitHub contribution graph" width="100%" />
 </div>
 
 ## 🎓 Certifications
 
-Deep Learning Specialization (DeepLearning.AI) · Machine Learning Specialization (DeepLearning.AI / Stanford) · Hugging Face NLP Course · Data Scientist Professional (DataCamp)
+| | Certification | Issuer |
+|:---:|---|---|
+| <img src="https://cdn.simpleicons.org/coursera/0056D2" width="18" height="18" alt="Coursera" /> | **Deep Learning Specialization** | DeepLearning.AI (Coursera) |
+| <img src="https://cdn.simpleicons.org/coursera/0056D2" width="18" height="18" alt="Coursera" /> | **Machine Learning Specialization** | DeepLearning.AI & Stanford (Coursera) |
+| <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="18" height="18" alt="Hugging Face" /> | **Hugging Face NLP Course** | Hugging Face |
+| <img src="https://cdn.simpleicons.org/datacamp/03EF62" width="18" height="18" alt="DataCamp" /> | **Data Scientist Professional** | DataCamp |
+| <img src="https://cdn.simpleicons.org/datacamp/03EF62" width="18" height="18" alt="DataCamp" /> | Associate Data Scientist (Python track) | DataCamp |
+| <img src="https://cdn.simpleicons.org/datacamp/03EF62" width="18" height="18" alt="DataCamp" /> | Machine Learning Scientist (Python track) | DataCamp |
+| <img src="https://cdn.simpleicons.org/datacamp/03EF62" width="18" height="18" alt="DataCamp" /> | Data Analyst (Python track) | DataCamp |
+| <img src="https://cdn.simpleicons.org/datacamp/03EF62" width="18" height="18" alt="DataCamp" /> | MLOps Fundamentals | DataCamp |
+| <img src="https://cdn.simpleicons.org/udemy/A435F0" width="18" height="18" alt="Udemy" /> | Fullstack Django Web Development | Kalob Taulien, Udemy |
 
 ---
 
 <p align="center">
-  <a href="https://bilal1203.github.io">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/ahmadbilal1203/">LinkedIn</a> ·
-  <a href="mailto:ahmad.bilal.chohan@gmail.com">Email</a>
+  <a href="https://bilal1203.github.io"><img src="https://img.shields.io/badge/Portfolio-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ahmadbilal1203/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ahmad.bilal.chohan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
